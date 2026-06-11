@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/noteListFragment">
+
+    <fragment
+        android:id="@+id/noteListFragment"
+        android:name="com.example.notekeeper.ui.list.NoteListFragment"
+        android:label="@string/notes"
+        tools:layout="@layout/fragment_note_list">
+        <action
+            android:id="@+id/action_list_to_detail"
+            app:destination="@id/noteDetailFragment" />
+        <action
+            android:id="@+id/action_list_to_add_edit"
+            app:destination="@id/addEditNoteFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/noteDetailFragment"
+        android:name="com.example.notekeeper.ui.detail.NoteDetailFragment"
+        android:label="@string/edit_note"
+        tools:layout="@layout/fragment_note_detail">
+        <argument android:name="noteId" app:argType="long" />
+        <action android:id="@+id/action_detail_to_add_edit" app:destination="@id/addEditNoteFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addEditNoteFragment"
+        android:name="com.example.notekeeper.ui.addedit.AddEditNoteFragment"
+        android:label="@string/add_note"
+        tools:layout="@layout/fragment_add_edit_note">
+        <argument android:name="noteId" app:argType="long" android:defaultValue="-1L" />
+    </fragment>
+
+</navigation>

@@ -1,0 +1,1 @@
+[{"navFile":"src\\main\\res\\navigation\\nav_graph.xml","javaFiles":["com.example.notekeeper.ui.list.NoteListFragmentDirections","com.example.notekeeper.ui.detail.NoteDetailFragmentDirections","com.example.notekeeper.ui.detail.NoteDetailFragmentArgs","com.example.notekeeper.ui.addedit.AddEditNoteFragmentArgs"]}]

@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">NoteKeeper</string>
+    <string name="notes">Бележки</string>
+    <string name="add_note">Нова бележка</string>
+    <string name="edit_note">Редактиране</string>
+    <string name="title_hint">Заглавие</string>
+    <string name="content_hint">Въведи бележка…</string>
+    <string name="save">Запази</string>
+    <string name="edit">Редактирай</string>
+    <string name="delete">Изтрий</string>
+    <string name="note_deleted">Бележката е изтрита</string>
+    <string name="title_required">Моля, въведи заглавие</string>
+    <string name="take_photo">Снимка</string>
+    <string name="no_camera">Камерата не е налична</string>
+    <string name="search_hint">Търси…</string>
+    <string name="empty_state">Нямаш бележки.\nНатисни + за да добавиш.</string>
+    <string name="content_description_note_photo">Снимка към бележката</string>
+    <string name="content_description_delete">Изтрий</string>
+</resources>
